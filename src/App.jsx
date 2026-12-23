@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import './styles.css';
 import CameraScreen from './screens/CameraScreen.jsx';
 import PlanFlow from './screens/PlanFlow.jsx';
@@ -200,6 +201,7 @@ export default function App() {
         />
       )}
       {toast && <div className="sim-toast">{toast}</div>}
+      <Analytics />
     </div>
   );
 }
